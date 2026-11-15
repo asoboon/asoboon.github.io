@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-11-15",
   "notices": [
+    {
+      "id": "2026-11-15-nov20-onward-shift-updates",
+      "status": "published",
+      "scope": "public-safe",
+      "priority": "schedule",
+      "title": "11/20以降の年間シフト変更・確認のお願い",
+      "summary": "11/20・21・24・26、12/6・22・25・27の勤務予定を更新しました。11/26は13:00〜18:00の登録を維持しています。12/25の一部終了時刻は仮登録で、まだ確定していません。",
+      "action": "スタッフはホームの「年間シフトを見る」から最新のシフト原本を開き、ご自身の出勤日と勤務時間を確認してください。変更内容に相違があれば管理者へお知らせください。",
+      "startsOn": "2026-11-15",
+      "expiresOn": "2026-12-27",
+      "verifiedOn": "2026-11-15"
+    },
     {
       "id": "2026-11-21-gunma-mascot-storage",
       "status": "published",
