@@ -97,7 +97,7 @@
 <div class="dateheading" id="staffday" aria-live="polite"></div>
 <div class="metrics" id="metrics"></div><div class="rosterhead"><strong>選んだ日の勤務予定者</strong><small id="roster-status" role="status">最新シフトを取得中…</small></div>
 <div id="stafflist" class="stafflist" aria-live="polite"><div class="empty">読み込み中…</div></div>
-<div class="roster-source"><a class="annual-shift-link" href="https://docs.google.com/spreadsheets/d/1exeiFi27B6ImRHsRy_F8zNBr5Exh7I0i/edit" rel="noopener noreferrer" target="_blank"><span class="annual-shift-icon" aria-hidden="true">📅</span><span class="annual-shift-copy"><strong>年間シフトを見る</strong><small>最新のシフト表を開く</small></span><span class="annual-shift-arrow" aria-hidden="true">↗</span></a><p class="roster-source-note">変更がある場合は、最新のシフト表と現場の指示を優先してください。</p></div>
+<div class="roster-source"><a class="annual-shift-link" href="https://docs.google.com/spreadsheets/d/1aS-eVEzzuxzizDWaYnNoTV0lBBcypL-tYjEnqA-qDhs/edit" rel="noopener noreferrer" target="_blank"><span class="annual-shift-icon" aria-hidden="true">📅</span><span class="annual-shift-copy"><strong>年間シフトを見る</strong><small>最新のシフト表を開く</small></span><span class="annual-shift-arrow" aria-hidden="true">↗</span></a><p class="roster-source-note">変更がある場合は、最新のシフト表と現場の指示を優先してください。</p></div>
 <p class="info" id="staffUpdated">最新のシフト集計を読み込み中です。個人別の勤務予定はシフト原本を確認してください。</p>
 </div></section>
 <section class="card boardcard" id="board" aria-labelledby="boardtitle">
@@ -129,7 +129,7 @@ function displayDate(iso){const {y,m,d,dow}=dateParts(iso);return `${y}年${m}�
 function advanceDate(iso,days){const {y,m,d}=dateParts(iso);return new Date(Date.UTC(y,m-1,d+days)).toISOString().slice(0,10);}
 function shiftLabel(code){if(code==='A')return '1日勤務（A）';const m=/^(\d{1,2})(?:\.(\d))?-(\d{1,2})(?:\.(\d))?$/.exec(code);if(!m)return code;const num=(a,b)=>Number(a)*60+(b==='5'?30:0);if(![undefined,'0','5'].includes(m[2])||![undefined,'0','5'].includes(m[4]))return code;let a=num(m[1],m[2]),b=num(m[3],m[4]);if(a>=b||b>1440)return code;const f=n=>pad(Math.floor(n/60))+':'+pad(n%60);return f(a)+'〜'+f(b);}
 let shiftCounts={},dailyRoster={},rosterUpdated={},rosterError='',rosterBusy=false,rosterFetchSeq=0,rosterScript=null,rosterTimeout=null;
-const sheetBase='https://docs.google.com/spreadsheets/d/1exeiFi27B6ImRHsRy_F8zNBr5Exh7I0i/gviz/tq';
+const sheetBase='https://docs.google.com/spreadsheets/d/1aS-eVEzzuxzizDWaYnNoTV0lBBcypL-tYjEnqA-qDhs/gviz/tq';
 const offCodes=new Set(['','休','有給','公休','欠','欠勤','振休','OFF','-','×','休み']);
 let selectedDate=TODAY();
 function cellValue(row,col){const c=row?.c?.[col];return c?.v??null}
